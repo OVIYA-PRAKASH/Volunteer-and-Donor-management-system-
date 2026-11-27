@@ -817,5 +817,5 @@ app.get('/admin.html', (req, res) => res.sendFile(path.join(__dirname, 'public',
 app.get('/about.html', (req, res) => res.sendFile(path.join(__dirname, 'public', 'about.html')));
 
 // Start server
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 3004;
 app.listen(PORT, () => console.log(`server is running on http://localhost:${PORT}`));
